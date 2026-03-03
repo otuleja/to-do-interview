@@ -1,4 +1,6 @@
-\"use client\";
+"use client";
+
+import { TodoApp } from "./components/TodoApp";
 
 export default function Main() {
   return (
@@ -11,7 +13,7 @@ export default function Main() {
         padding: 24,
       }}
     >
-      Main
+      <TodoApp />
     </main>
   );
 }
